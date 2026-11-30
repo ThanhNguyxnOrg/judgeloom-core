@@ -62,6 +62,7 @@ _sentry_dsn = env("SENTRY_DSN", default="")
 
 if _sentry_dsn:
     import logging
+
     import sentry_sdk
     from sentry_sdk.integrations.celery import CeleryIntegration
     from sentry_sdk.integrations.django import DjangoIntegration
