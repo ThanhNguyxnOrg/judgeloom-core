@@ -6,14 +6,14 @@
 # =============================================================================
 
 # Catch-all — repository owner reviews everything by default
-*                       @ThanhNguyxn07
+*                       @ThanhNguyxnOrg/owner
 
 # CI / GitHub configuration
-/.github/                @ThanhNguyxn07
+/.github/                @ThanhNguyxnOrg/owner
 
 # Project-wide tooling and configuration
-/pyproject.toml          @ThanhNguyxn07
-/Makefile                @ThanhNguyxn07
-/requirements/           @ThanhNguyxn07
-/docker/                 @ThanhNguyxn07
-/docker-compose*.yml     @ThanhNguyxn07
+/pyproject.toml          @ThanhNguyxnOrg/owner
+/Makefile                @ThanhNguyxnOrg/owner
+/requirements/           @ThanhNguyxnOrg/owner
+/docker/                 @ThanhNguyxnOrg/owner
+/docker-compose*.yml     @ThanhNguyxnOrg/owner
