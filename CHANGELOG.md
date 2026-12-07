@@ -52,3 +52,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - chore(deps)(deps-dev): update ruff requirement (#85) ([d70c91d](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/d70c91db5ad99a16bf10eb16f6f9c657599577c2))
 
+## [0.1.4] - 2026-12-07
+
+### Bug Fixes and Performance
+
+- keep python-dateutil<3.0 for celery 5.7.0 compatibility ([296da9a](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/296da9a4e8757f4520b0e088b551ee6bbab66c72))
+
+### Other changes
+
+- build(docker)(deps): bump criyle/go-judge (#88) ([fecde16](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/fecde1647aa4a5fe8e5378831b49fd35028d04f7))
+- chore(deps)(deps-dev): update ipython requirement (#90) ([b9149e4](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/b9149e41474f90a68ea753234c2651aac7da2c80))
+- chore(deps)(deps): bump the python-production group in /requirements with 6 updates (#89) ([689ef6c](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/689ef6c60ae636fd756bbe439ceb4442e42b05f2))
+- chore(deps)(deps): bump the python-production group ([f30454a](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/f30454a423b7bd34ec2025b3fb1fe68aff43316a))
+
