@@ -27,6 +27,10 @@ updates:
     commit-message:
       prefix: "chore(deps)"
       include: "scope"
+    ignore:
+      - dependency-name: "python-dateutil"
+        update-types:
+          - "version-update:semver-major"
     groups:
       python-production:
         # All non-dev runtime deps in a single weekly PR per update-type
