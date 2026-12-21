@@ -73,3 +73,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore(dependabot): ignore python-dateutil major updates (#97) ([63c4950](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/63c495057b7b5153ce890619ca41b7c2d350cde7))
 - chore(deps)(deps): bump the python-production group (#98) ([8794892](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/8794892bfe4deb4efdab8d84a6ca6b31c2b602be))
 
+## [0.1.6] - 2026-12-21
+
+### Other changes
+
+- chore(deps)(deps): bump the python-production group (#99) ([4311126](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/43111263125082930ed78b2bc88dc3a5d67d780d))
+- chore(deps)(deps-dev): bump the python-development group (#100) ([c418a8b](https://github.com/ThanhNguyxnOrg/judgeloom-core/commit/c418a8b8f269436eb8a92cf6f06a690485a84b75))
+
